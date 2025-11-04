@@ -1,0 +1,15 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local env / state
+.env
+expense.db
+.streamlit/
+
+# OS junk
+.DS_Store
+
