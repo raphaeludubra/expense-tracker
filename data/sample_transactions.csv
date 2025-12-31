@@ -1,0 +1,11 @@
+account,account_type,merchant,category,txn_date,amount,description,tags
+Checking,checking,Metro,Groceries,2025-09-01,-56.32,Weekly groceries,food;home
+Checking,checking,Starbucks,Coffee,2025-09-02,-4.75,Latte,treat
+Checking,checking,OC Transpo,Transport,2025-09-03,-128.0,Monthly pass,commute
+Credit,credit,Amazon,Shopping,2025-09-04,-32.49,USB-C cable,tech
+Checking,checking,Paychex,Income,2025-09-05,1800.0,Paycheque,income
+Credit,credit,Cineplex,Entertainment,2025-09-07,-15.99,Movie night,fun
+Checking,checking,Loblaws,Groceries,2025-09-08,-72.11,Groceries,food
+Checking,checking,Hydro Ottawa,Utilities,2025-09-10,-94.12,Electric bill,home
+Credit,credit,Spotify,Entertainment,2025-09-12,-10.99,Subscription,recurring
+Checking,checking,Carleton TUITION,Education,2025-09-15,-650.0,Tuition fee,school
